@@ -42,14 +42,6 @@ Text and icons check the wallpaper behind them and switch between light and dark
 
 ## Install
 
-There are two versions of Unwind. They look and work the same, and only differ in how they update.
-
-**F-Droid version** (once it's listed): search for Unwind Launcher in the F-Droid app, or open
-[f-droid.org/packages/com.unwind.launcher](https://f-droid.org/packages/com.unwind.launcher/).
-Updates come through F-Droid. In Unwind, Preferences > About checks F-Droid for a newer version and opens its page. This version has no installer inside it.
-
-**GitHub version:**
-
 1. Download the latest APK from [Releases](../../releases).
 2. Sideload it onto your TV.
 
